@@ -1,115 +1,110 @@
-<div align="center">
+<img align="right" src="https://avatars.githubusercontent.com/u/100823312?u=b46f16a01956c5ffcf2827a7bb5be6fedfd3e315&amp;v=4" height="250" width="250" alt="Arya Patel GitHub avatar" />
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · kod666</sub></p>
-<h1>Arya Patel</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+# 👋 Hi, I’m Arya Patel
+**A Passionate Software Developer | Learning How To Build With Rust**
 
-<p><a href="https://github.com/kod666">GitHub</a> &nbsp;·&nbsp; <a href="https://x.com/Aryapat02221918">X</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/100823312?u=b46f16a01956c5ffcf2827a7bb5be6fedfd3e315&amp;v=4" width="180" alt="Arya Patel GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
 
-<h2>What teams can evaluate quickly</h2>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · TypeScript · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>10 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>177 contributions · 35 active days</p></td>
-</tr>
-</table>
+- I ❤️ building UI/UX , web apps, and Rust Applications .
+- I use arch btw.
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-<h2>Proof at a glance</h2>
+## 🌟 Key Highlights
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>10</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>177</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>6</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+### 💡 Interests
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kod666"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=kod666&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F100823312%3Fu%3Db46f16a01956c5ffcf2827a7bb5be6fedfd3e315%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=kod666&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F100823312%3Fu%3Db46f16a01956c5ffcf2827a7bb5be6fedfd3e315%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Arya Patel GitHub proof metrics" />
-</picture></a>
-</p>
+- **🚀 Web Development:** Building dynamic, responsive, and accessible websites with modern frameworks.
+  
+- **🤖 AI & Machine Learning:** Diving into intelligent algorithms and systems for impactful applications.
+  
+- **📊 Data Science:** Turning raw data into meaningful insights, empowering data-driven decisions.
+  
+- **🎨 UI/UX Design:** Designing engaging and user-centered digital experiences.
+  
+- **🔒 Cybersecurity Enthusiast:** Learning ethical hacking techniques to contribute to a safer digital world.
 
-<h2>Selected work</h2>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=kod666&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F100823312%3Fu%3Db46f16a01956c5ffcf2827a7bb5be6fedfd3e315%26v%3D4&repos=kod666%2FRed-Eye-main%2Ckod666%2FImpact-Grid%2Ckod666%2FStudyGroup-plus%2Ckod666%2Frust_web_acitix&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=kod666&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F100823312%3Fu%3Db46f16a01956c5ffcf2827a7bb5be6fedfd3e315%26v%3D4&repos=kod666%2FRed-Eye-main%2Ckod666%2FImpact-Grid%2Ckod666%2FStudyGroup-plus%2Ckod666%2Frust_web_acitix&v=recruiter-projects-1&mode=dark" width="100%" alt="Arya Patel selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/KOD666/Red-Eye-main">Red-Eye-main</a></h3>
-<p>RedEye is a centralized Endpoint Detection and Response (EDR) and Command &amp; Control (C2) platform. It monitors a fleet of endpoints (Windows, Linux, A</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/KOD666/Red-Eye-main">Read the repository →</a></p>
-</td>
-</tr>
-</table>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/KOD666/Impact-Grid">Impact-Grid</a></h3><p>ImpactGrid is an AI-powered platform that transforms unstructured NGO reports into actionable insights by identifying urgent community needs, predicti</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/KOD666/StudyGroup-plus">StudyGroup-plus</a></h3><p>Study Group Connector is a full-stack web application designed to bring learners together. It allows users to sign up, log in, create or join study gr</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/KOD666/rust_web_acitix">rust_web_acitix</a></h3><p>A selected public project.</p><p><sub>Rust · ⭐ 0</sub></p></td>
-</tr>
-</table>
 
-<h2>Technical toolkit</h2>
+### 🛠️ Technologies & Tools
+ ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+ ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-43853D?style=flat&logo=node.js&logoColor=white)
+ ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) 
+ ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+ ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+ ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+ ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+ ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white)
+ ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+ ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white)
+ ![Threejs](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)
+![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
+![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=kod666&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F100823312%3Fu%3Db46f16a01956c5ffcf2827a7bb5be6fedfd3e315%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=kod666&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F100823312%3Fu%3Db46f16a01956c5ffcf2827a7bb5be6fedfd3e315%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Arya Patel technology stack" />
-</picture>
-</p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>46% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>31% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>16% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>2% of public code</sub></td>
-</tr>
-</table>
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+ ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
 
-<h2>Consistency signal</h2>
+![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
+![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white)
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue)
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=kod666&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F100823312%3Fu%3Db46f16a01956c5ffcf2827a7bb5be6fedfd3e315%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=kod666&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F100823312%3Fu%3Db46f16a01956c5ffcf2827a7bb5be6fedfd3e315%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Arya Patel contribution activity" />
-</picture>
-</p>
 
-<hr />
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/kod666">GitHub</a><br /><a href="https://x.com/Aryapat02221918">X</a></td>
-</tr>
-</table>
+![CodePen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)
+![Hackerrank](https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)
+![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06)
+![Kaggle](https://img.shields.io/badge/Kaggle-035a7d?style=for-the-badge&logo=kaggle&logoColor=white)
 
-<p align="center"><sub>Arya Patel · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kod666">GitSkins</a></sub></p>
+
+![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
+![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+ ![Tauri](https://img.shields.io/badge/tauri-%2324C8DB.svg?style=for-the-badge&logo=tauri&logoColor=%23FFFFFF)
+
+
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+
+
+## 🌟 Notable Projects
+
+- **[RedEye](https://github.com/KOD666/Red-Eye-main)** <br>
+  <sub>RedEye is a centralized Endpoint Detection and Response (EDR) and Command & Control (C2) platform. It monitors a fleet of endpoints (Windows, Linux, Android), ingests telemetry, runs automated threat detection, integrates with external threat-intelligence APIs, and presents findings in a real-time operator dashboard. </sub>
+
+- **[Impact Grid](https://github.com/KOD666/Impact-Grid)** <br>
+  <sub>ImpactGrid is an AI-powered platform that transforms unstructured NGO reports into actionable insights by identifying urgent community needs, predicting emerging risks, and automatically generating volunteer missions It enables real-time coordination between organizations and volunteers through intelligent prioritization and location-based matching</sub>
+
+- **[StudyGroup](https://github.com/KOD666/StudyGroup-plus)** <br>
+  <sub>Hackathon project: Study Group Connector is a full-stack web application designed to bring learners together. It allows users to sign up, log in, create or join study groups, and collaborate with like-minded individuals. Built with React, Next.js, and MongoDB for a smooth, modern experience.</sub>
+
+
+## 🤝 Connect & Collaborate
+
+- **LinkedIn:** [Arya Patel](https://www.linkedin.com/in/aryapatel71/)
+
+
+### 💬 Open for discussions, ideas, and potential collaborations. Let’s create something amazing together!
+
+---
+
+<h3 align="center">✨ Thanks for stopping by! ✨</h3>
