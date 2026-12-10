@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270" role="img" aria-label="KOD666 animated ASCII banner">
+  <style>
+    .bg { fill: #0d1117; }
+    .panel { fill: #11161f; stroke: #252d3a; stroke-width: 1; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 13px; letter-spacing: 0.3px; }
+    .title-ascii { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 14px; font-weight: 700; fill: #e6edf3; }
+    .accent { fill: #58a6ff; }
+    .accent-dim { fill: #265a96; }
+    .muted { fill: #7d8590; }
+    .bright { fill: #e6edf3; }
+    .signal { fill: #3fb950; }
+    .scan-bar { fill: #58a6ff; opacity: 0.055; animation: scanSweep 2.88s linear infinite; }
+    .cursor { animation: blinkCursor 0.66s steps(1, end) infinite; }
+    .pulse-soft { animation: pulseOpacity 1.68s ease-in-out infinite; }
+    .f1 { animation: step4 1.44s steps(1, end) infinite 0s; }
+    .f2 { animation: step4 1.44s steps(1, end) infinite -1.08s; }
+    .f3 { animation: step4 1.44s steps(1, end) infinite -0.72s; }
+    .f4 { animation: step4 1.44s steps(1, end) infinite -0.36s; }
+    .w1 { animation: step4 0.96s steps(1, end) infinite 0s; }
+    .w2 { animation: step4 0.96s steps(1, end) infinite -0.72s; }
+    .w3 { animation: step4 0.96s steps(1, end) infinite -0.48s; }
+    .w4 { animation: step4 0.96s steps(1, end) infinite -0.24s; }
+    @keyframes scanSweep { 0% { transform: translateY(16px); } 100% { transform: translateY(242px); } }
+    @keyframes blinkCursor { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulseOpacity { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @keyframes step4 { 0%, 24.9% { opacity: 1; } 25%, 100% { opacity: 0; } }
+  </style>
+  <rect class="bg" width="920" height="270" rx="8"/>
+  <rect class="panel" x="12" y="12" width="896" height="246" rx="6"/>
+  <rect class="scan-bar" x="13" y="0" width="894" height="10"/>
+  <text class="mono muted" x="32" y="38" xml:space="preserve">┌──[ <tspan class="accent">KOD666 // SIGNAL DOSSIER</tspan> ]───────────────────────────────────────────[ <tspan class="signal">●</tspan> <tspan class="bright">NODE: ONLINE</tspan> ]──┐</text>
+  <g class="f1">
+    <text class="mono accent-dim" x="38" y="68" xml:space="preserve">  01  A7  ░  FF  19  C2</text>
+    <text class="mono accent-dim" x="38" y="84" xml:space="preserve">  █   4E  ▓  09  ▒   88</text>
+    <text class="mono accent" x="38" y="100" xml:space="preserve">  3C  █   7B ░   D1  ▓ </text>
+    <text class="mono accent" x="38" y="116" xml:space="preserve">  ░   92  █  E4  █   04</text>
+    <text class="mono accent" x="38" y="132" xml:space="preserve">  6A  ▒   11 ▓   55  ░ </text>
+    <text class="mono accent-dim" x="38" y="148" xml:space="preserve">  ▓   B0  ░  3F  ▒   █ </text>
+    <text class="mono accent-dim" x="38" y="164" xml:space="preserve">  14  7D  █  C8  02  9A</text>
+  </g>
+  <g class="f2" opacity="0">
+    <text class="mono accent-dim" x="38" y="68" xml:space="preserve">  ▓   4E  09 ▒   88  01</text>
+    <text class="mono accent-dim" x="38" y="84" xml:space="preserve">  3C  ░   █  D1  ▓   A7</text>
+    <text class="mono accent" x="38" y="100" xml:space="preserve">  █   92  E4 █   04  FF</text>
+    <text class="mono accent" x="38" y="116" xml:space="preserve">  6A  ▓   11 ░   55  19</text>
+    <text class="mono accent" x="38" y="132" xml:space="preserve">  ▒   B0  3F ▒   █   C2</text>
+    <text class="mono accent-dim" x="38" y="148" xml:space="preserve">  14  7D  ░  C8  02  ▓ </text>
+    <text class="mono accent-dim" x="38" y="164" xml:space="preserve">  01  A7  ▓  FF  19  ░ </text>
+  </g>
+  <g class="f3" opacity="0">
+    <text class="mono accent-dim" x="38" y="68" xml:space="preserve">  3C  █   7B ░   D1  ▓ </text>
+    <text class="mono accent-dim" x="38" y="84" xml:space="preserve">  ░   92  █  E4  █   04</text>
+    <text class="mono accent" x="38" y="100" xml:space="preserve">  6A  ▒   11 ▓   55  ░ </text>
+    <text class="mono accent" x="38" y="116" xml:space="preserve">  ▓   B0  ░  3F  ▒   █ </text>
+    <text class="mono accent" x="38" y="132" xml:space="preserve">  14  7D  █  C8  02  9A</text>
+    <text class="mono accent-dim" x="38" y="148" xml:space="preserve">  01  A7  ░  FF  19  C2</text>
+    <text class="mono accent-dim" x="38" y="164" xml:space="preserve">  █   4E  ▓  09  ▒   88</text>
+  </g>
+  <g class="f4" opacity="0">
+    <text class="mono accent-dim" x="38" y="68" xml:space="preserve">  6A  ▒   11 ▓   55  ░ </text>
+    <text class="mono accent-dim" x="38" y="84" xml:space="preserve">  ▓   B0  ░  3F  ▒   █ </text>
+    <text class="mono accent" x="38" y="100" xml:space="preserve">  14  7D  █  C8  02  9A</text>
+    <text class="mono accent" x="38" y="116" xml:space="preserve">  01  A7  ░  FF  19  C2</text>
+    <text class="mono accent" x="38" y="132" xml:space="preserve">  █   4E  ▓  09  ▒   88</text>
+    <text class="mono accent-dim" x="38" y="148" xml:space="preserve">  3C  █   7B ░   D1  ▓ </text>
+    <text class="mono accent-dim" x="38" y="164" xml:space="preserve">  ░   92  █  E4  █   04</text>
+  </g>
+  <text class="title-ascii" x="280" y="72"  xml:space="preserve">██╗  ██╗ ██████╗ ██████╗  ██████╗  ██████╗  ██████╗</text>
+  <text class="title-ascii" x="280" y="89"  xml:space="preserve">██║ ██╔╝██╔═══██╗██╔══██╗██╔════╝ ██╔════╝ ██╔════╝</text>
+  <text class="title-ascii" x="280" y="106" xml:space="preserve">█████╔╝ ██║   ██║██║  ██║███████╗ ███████╗ ███████╗</text>
+  <text class="title-ascii" x="280" y="123" xml:space="preserve">██╔═██╗ ██║   ██║██║  ██║██╔═══██╗██╔═══██╗██╔═══██╗</text>
+  <text class="title-ascii" x="280" y="140" xml:space="preserve">██║  ██╗╚██████╔╝██████╔╝╚██████╔╝╚██████╔╝╚██████╔╝</text>
+  <text class="title-ascii accent" x="280" y="157" xml:space="preserve">╚═╝  ╚═╝ ╚═════╝ ╚═════╝  ╚═════╝  ╚═════╝  ╚═════╝</text>
+  <text class="mono bright" x="280" y="186" xml:space="preserve">ARYA PATEL  <tspan class="muted">|</tspan>  <tspan class="accent">Security Systems · EDR &amp; C2 · Applied AI · Rust &amp; Web</tspan></text>
+  <g class="w1"><text class="mono accent" x="38" y="216" xml:space="preserve">WAVE // ▁▂▃▅▇█▆▄▂▁▁▂▄▆▇█▅▃▂▁▂▃▅▆█▇▄▂▁▁▃▅▇█▆▃▂▁▂▄▆█▇▅▃▁▁▂▄▆▇█▆▄▂▁▂▃▅▇█▆▄▂▁  <tspan class="muted">[SYNC 60Hz]</tspan></text></g>
+  <g class="w2" opacity="0"><text class="mono accent" x="38" y="216" xml:space="preserve">WAVE // ▂▃▅▇█▆▄▂▁▁▂▄▆▇█▅▃▂▁▂▃▅▆█▇▄▂▁▁▃▅▇█▆▃▂▁▂▄▆█▇▅▃▁▁▂▄▆█▇▄▂▁▂▃▅▇█▆▄▂▁▁  <tspan class="muted">[SYNC 60Hz]</tspan></text></g>
+  <g class="w3" opacity="0"><text class="mono accent" x="38" y="216" xml:space="preserve">WAVE // ▃▅▇█▆▄▂▁▁▂▄▆▇█▅▃▂▁▂▃▅▆█▇▄▂▁▁▃▅▇█▆▃▂▁▂▄▆█▇▅▃▁▁▂▄▆█▇▅▃▁▂▃▅▇█▆▄▂▁▁▂  <tspan class="muted">[SYNC 60Hz]</tspan></text></g>
+  <g class="w4" opacity="0"><text class="mono accent" x="38" y="216" xml:space="preserve">WAVE // ▅▇█▆▄▂▁▁▂▄▆▇█▅▃▂▁▂▃▅▆█▇▄▂▁▁▃▅▇█▆▃▂▁▂▄▆█▇▅▃▁▁▂▄▆█▇▅▃▂▁▂▃▅▇█▆▄▂▁▁▂▃  <tspan class="muted">[SYNC 60Hz]</tspan></text></g>
+  <text class="mono muted" x="32" y="242" xml:space="preserve">└──[ <tspan class="bright">github.com/KOD666</tspan> ]──[ <tspan class="pulse-soft bright">SINCE 2022-03</tspan> ]──[ <tspan class="bright">10 REPOS</tspan> ]───────────────────────[ <tspan class="accent">READY</tspan> <tspan class="accent cursor">█</tspan> ]──┘</text>
+</svg>

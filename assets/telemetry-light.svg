@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 148" width="920" height="148" role="img" aria-label="Animated ASCII telemetry channels">
+  <style>
+    .bg { fill: #ffffff; }
+    .panel { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 13px; }
+    .accent { fill: #0969da; }
+    .signal { fill: #1a7f37; }
+    .info { fill: #1b6c80; }
+    .muted { fill: #656d76; }
+    .bright { fill: #1f2328; }
+    .s1 { animation: step3 0.90s steps(1, end) infinite 0s; }
+    .s2 { animation: step3 0.90s steps(1, end) infinite -0.59s; }
+    .s3 { animation: step3 0.90s steps(1, end) infinite -0.30s; }
+    @keyframes step3 { 0%, 33.2% { opacity: 1; } 33.3%, 100% { opacity: 0; } }
+  </style>
+  <rect class="bg" width="920" height="148" rx="8"/>
+  <rect class="panel" x="12" y="10" width="896" height="128" rx="6"/>
+  <text class="mono muted" x="32" y="34" xml:space="preserve">CHANNEL         DOMAIN                     SIGNAL LOAD            STATUS</text>
+  <g class="s1">
+    <text class="mono bright" x="32" y="58"  xml:space="preserve">CH-01 RED-EYE   <tspan class="muted">EDR · C2 · Telemetry</tspan>       <tspan class="accent">[██████████░░]</tspan> 84%     <tspan class="signal">ACTIVE</tspan></text>
+    <text class="mono bright" x="32" y="80"  xml:space="preserve">CH-02 IMPACT    <tspan class="muted">AI · Risk · Civic Ops</tspan>      <tspan class="info">[█████████░░░]</tspan> 76%     <tspan class="signal">ACTIVE</tspan></text>
+    <text class="mono bright" x="32" y="102" xml:space="preserve">CH-03 STUDY+    <tspan class="muted">Next.js · MongoDB</tspan>          <tspan class="info">[████████░░░░]</tspan> 68%     <tspan class="signal">DEPLOYED</tspan></text>
+    <text class="mono bright" x="32" y="122" xml:space="preserve">CH-04 ACTIX     <tspan class="muted">Rust · Async Web</tspan>           <tspan class="muted">[███████░░░░░]</tspan> 58%     <tspan class="muted">STANDBY · PKT 0x4F 0xA1</tspan></text>
+  </g>
+  <g class="s2" opacity="0">
+    <text class="mono bright" x="32" y="58"  xml:space="preserve">CH-01 RED-EYE   <tspan class="muted">EDR · C2 · Telemetry</tspan>       <tspan class="accent">[███████████░]</tspan> 91%     <tspan class="signal">ACTIVE</tspan></text>
+    <text class="mono bright" x="32" y="80"  xml:space="preserve">CH-02 IMPACT    <tspan class="muted">AI · Risk · Civic Ops</tspan>      <tspan class="info">[████████░░░░]</tspan> 69%     <tspan class="signal">ACTIVE</tspan></text>
+    <text class="mono bright" x="32" y="102" xml:space="preserve">CH-03 STUDY+    <tspan class="muted">Next.js · MongoDB</tspan>          <tspan class="info">[█████████░░░]</tspan> 74%     <tspan class="signal">DEPLOYED</tspan></text>
+    <text class="mono bright" x="32" y="122" xml:space="preserve">CH-04 ACTIX     <tspan class="muted">Rust · Async Web</tspan>           <tspan class="muted">[██████░░░░░░]</tspan> 52%     <tspan class="muted">STANDBY · PKT 0x8C 0x19</tspan></text>
+  </g>
+  <g class="s3" opacity="0">
+    <text class="mono bright" x="32" y="58"  xml:space="preserve">CH-01 RED-EYE   <tspan class="muted">EDR · C2 · Telemetry</tspan>       <tspan class="accent">[█████████░░░]</tspan> 79%     <tspan class="signal">ACTIVE</tspan></text>
+    <text class="mono bright" x="32" y="80"  xml:space="preserve">CH-02 IMPACT    <tspan class="muted">AI · Risk · Civic Ops</tspan>      <tspan class="info">[██████████░░]</tspan> 82%     <tspan class="signal">ACTIVE</tspan></text>
+    <text class="mono bright" x="32" y="102" xml:space="preserve">CH-03 STUDY+    <tspan class="muted">Next.js · MongoDB</tspan>          <tspan class="info">[███████░░░░░]</tspan> 63%     <tspan class="signal">DEPLOYED</tspan></text>
+    <text class="mono bright" x="32" y="122" xml:space="preserve">CH-04 ACTIX     <tspan class="muted">Rust · Async Web</tspan>           <tspan class="muted">[████████░░░░]</tspan> 64%     <tspan class="muted">STANDBY · PKT 0xD3 0x7E</tspan></text>
+  </g>
+</svg>

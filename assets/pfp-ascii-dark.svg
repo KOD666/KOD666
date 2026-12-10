@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 416" width="920" height="416" role="img" aria-label="KOD666 Arya Patel animated ASCII avatar portrait">
+  <style>
+    .bg { fill: #0d1117; }
+    .panel { fill: #11161f; stroke: #252d3a; stroke-width: 1; }
+    .ascii { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 12px; letter-spacing: 0.4px; }
+    .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; font-size: 13px; }
+    .accent { fill: #58a6ff; }
+    .accent-dim { fill: #265a96; }
+    .bright { fill: #e6edf3; }
+    .muted { fill: #7d8590; }
+    .signal { fill: #3fb950; }
+    .scan-bar { fill: #58a6ff; opacity: 0.06; animation: scanSweep 2.9s linear infinite; }
+    .f1 { animation: step2 0.96s steps(1, end) infinite 0s; }
+    .f2 { animation: step2 0.96s steps(1, end) infinite -0.48s; }
+    .cursor { animation: blink 0.66s steps(1, end) infinite; }
+    @keyframes scanSweep { 0% { transform: translateY(34px); } 100% { transform: translateY(382px); } }
+    @keyframes step2 { 0%, 49.9% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  </style>
+  <rect class="bg" width="920" height="416" rx="8"/>
+  <rect class="panel" x="12" y="12" width="896" height="392" rx="6"/>
+  <rect class="scan-bar" x="28" y="0" width="410" height="8"/>
+
+  <text class="mono muted" x="32" y="36" xml:space="preserve">┌──[ <tspan class="accent">ASCII PFP // AVATAR_ID: 100823312</tspan> ]────────────────────────────[ <tspan class="signal">●</tspan> <tspan class="bright">LOCKED</tspan> ]──┐</text>
+
+  <g class="f1">
+    <text class="ascii bright" x="34" y="58" xml:space="preserve">                                                </text>
+    <text class="ascii bright" x="34" y="72" xml:space="preserve">                                                </text>
+    <text class="ascii bright" x="34" y="86" xml:space="preserve">                                                </text>
+    <text class="ascii bright" x="34" y="100" xml:space="preserve">                   ....::.::.:::                </text>
+    <text class="ascii bright" x="34" y="114" xml:space="preserve">                  ::..       ..:+:::.....       </text>
+    <text class="ascii bright" x="34" y="128" xml:space="preserve">              :.::. ....::+::::..:......:+:     </text>
+    <text class="ascii bright" x="34" y="142" xml:space="preserve">       :::::::++#+::.........           :++:+   </text>
+    <text class="ascii accent" x="34" y="156" xml:space="preserve">       :..  ...  . .:+#@@@@@@#++::.     :++:    </text>
+    <text class="ascii accent" x="34" y="170" xml:space="preserve">        .#.    .+##@@@@@@@@@@#::.+@#.  .:+:.    </text>
+    <text class="ascii accent" x="34" y="184" xml:space="preserve">         .::::.+@..:@#:#@@##@+  ..##::.:.       </text>
+    <text class="ascii accent" x="34" y="198" xml:space="preserve">           ..:::++  :#+@+#@@+  ...#+:.          </text>
+    <text class="ascii accent" x="34" y="212" xml:space="preserve">               .+#:  .::++:.  .:++:.            </text>
+    <text class="ascii accent" x="34" y="226" xml:space="preserve">                ..:+::.:.. .:.:++.              </text>
+    <text class="ascii bright" x="34" y="240" xml:space="preserve">                   ...:+::::::.                 </text>
+    <text class="ascii bright" x="34" y="254" xml:space="preserve">                                                </text>
+    <text class="ascii bright" x="34" y="268" xml:space="preserve">                 .   .:::::..                   </text>
+    <text class="ascii bright" x="34" y="282" xml:space="preserve">                .#++:@@@@@@@@+.                 </text>
+    <text class="ascii bright" x="34" y="296" xml:space="preserve">               :+:.+ @@@@@@@@@#:                </text>
+    <text class="ascii bright" x="34" y="310" xml:space="preserve">        .::::::+.  : :@@@@@@@@@:++:             </text>
+    <text class="ascii bright" x="34" y="324" xml:space="preserve">       .#+:..  :   :.  .:#@@@@@:.:#:            </text>
+    <text class="ascii bright" x="34" y="338" xml:space="preserve">        ..    .:   .+:   .+#+##+..:++.          </text>
+    <text class="ascii bright" x="34" y="352" xml:space="preserve">              :.   ::+. :@+   .:#+.:.+          </text>
+    <text class="ascii bright" x="34" y="366" xml:space="preserve">             .+    ..##:@@#:...+@@:             </text>
+    <text class="ascii bright" x="34" y="380" xml:space="preserve">                   :::@++ @@+                   </text>
+  </g>
+  <g class="f2" opacity="0">
+    <text class="ascii bright" x="34" y="58" xml:space="preserve">                                                </text>
+    <text class="ascii bright" x="34" y="72" xml:space="preserve">                                                </text>
+    <text class="ascii bright" x="34" y="86" xml:space="preserve">                                                </text>
+    <text class="ascii bright" x="34" y="100" xml:space="preserve">                   ····::·::·:::                </text>
+    <text class="ascii bright" x="34" y="114" xml:space="preserve">                  ::··       ··:*:::·····       </text>
+    <text class="ascii bright" x="34" y="128" xml:space="preserve">              :·::· ····::*::::··:······:*:     </text>
+    <text class="ascii bright" x="34" y="142" xml:space="preserve">       :::::::**%*::·········           :**:*   </text>
+    <text class="ascii accent" x="34" y="156" xml:space="preserve">       :··  ···  · ·:*%█@@@@█%**::·     :**:    </text>
+    <text class="ascii accent" x="34" y="170" xml:space="preserve">        ·%·    ·*%%@@@█@@@@█@%::·*@%·  ·:*:·    </text>
+    <text class="ascii accent" x="34" y="184" xml:space="preserve">         ·::::·*█··:@%:%@@%%@*  ··%%::·:·       </text>
+    <text class="ascii accent" x="34" y="198" xml:space="preserve">           ··:::**  :%*@*%@@*  ···%*:·          </text>
+    <text class="ascii accent" x="34" y="212" xml:space="preserve">               ·*%:  ·::**:·  ·:**:·            </text>
+    <text class="ascii accent" x="34" y="226" xml:space="preserve">                ··:*::·:·· ·:·:**·              </text>
+    <text class="ascii bright" x="34" y="240" xml:space="preserve">                   ···:*::::::·                 </text>
+    <text class="ascii bright" x="34" y="254" xml:space="preserve">                                                </text>
+    <text class="ascii bright" x="34" y="268" xml:space="preserve">                 ·   ·:::::··                   </text>
+    <text class="ascii bright" x="34" y="282" xml:space="preserve">                ·%**:@@@█@@@@*·                 </text>
+    <text class="ascii bright" x="34" y="296" xml:space="preserve">               :*:·* @@█@@@@█@%:                </text>
+    <text class="ascii bright" x="34" y="310" xml:space="preserve">        ·::::::*·  : :█@@@@█@@@:**:             </text>
+    <text class="ascii bright" x="34" y="324" xml:space="preserve">       ·%*:··  :   :·  ·:%█@@@@:·:%:            </text>
+    <text class="ascii bright" x="34" y="338" xml:space="preserve">        ··    ·:   ·*:   ·*%*%%*··:**·          </text>
+    <text class="ascii bright" x="34" y="352" xml:space="preserve">              :·   ::*· :@*   ·:%*·:·*          </text>
+    <text class="ascii bright" x="34" y="366" xml:space="preserve">             ·*    ··%%:@@%:···*@█:             </text>
+    <text class="ascii bright" x="34" y="380" xml:space="preserve">                   :::█** @█*                   </text>
+  </g>
+
+  <text class="mono accent" x="458" y="84" xml:space="preserve">OPERATOR PROFILE // KOD666</text>
+  <text class="mono muted" x="458" y="106" xml:space="preserve">─────────────────────────────────────────────</text>
+  <text class="mono bright" x="458" y="134" xml:space="preserve">NAME       <tspan class="muted">::</tspan> <tspan class="accent">Arya Patel</tspan></text>
+  <text class="mono bright" x="458" y="158" xml:space="preserve">OS         <tspan class="muted">::</tspan> Arch Linux (btw)</text>
+  <text class="mono bright" x="458" y="182" xml:space="preserve">FOCUS      <tspan class="muted">::</tspan> UI/UX · Web · Rust · Security</text>
+  <text class="mono bright" x="458" y="206" xml:space="preserve">SYSTEMS    <tspan class="muted">::</tspan> Red-Eye EDR · Impact-Grid</text>
+  <text class="mono bright" x="458" y="230" xml:space="preserve">PALETTE    <tspan class="muted">::</tspan> <tspan class="accent">Ice Signal (1.6x Rapid)</tspan></text>
+
+  <text class="mono muted" x="458" y="274" xml:space="preserve">MATRIX FEED // LIVE HASH</text>
+  <g class="f1">
+    <text class="mono accent-dim" x="458" y="298" xml:space="preserve">0x6B 0x6F 0x64 0x36 0x36 0x36  [ SYNC OK ]</text>
+    <text class="mono accent"     x="458" y="320" xml:space="preserve">░▒▓█  RUST · TYPESCRIPT · PYTHON  █▓▒░</text>
+  </g>
+  <g class="f2" opacity="0">
+    <text class="mono accent-dim" x="458" y="298" xml:space="preserve">0x41 0x52 0x59 0x41 0x5F 0x50  [ SYNC OK ]</text>
+    <text class="mono accent"     x="458" y="320" xml:space="preserve">█▓▒░  RUST · TYPESCRIPT · PYTHON  ░▒▓█</text>
+  </g>
+  <text class="mono bright" x="458" y="356" xml:space="preserve">&gt; ./render_avatar --ascii --mode=live <tspan class="accent cursor">█</tspan></text>
+  <text class="mono muted" x="32" y="392" xml:space="preserve">└──[ <tspan class="bright">48×24 MONO PORTRAIT</tspan> ]──────────────────────────────────────────[ <tspan class="accent">60Hz CSS</tspan> ]──┘</text>
+</svg>
